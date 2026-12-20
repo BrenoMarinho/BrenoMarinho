@@ -4,7 +4,7 @@
 
 ## 👨🏻‍💻 Sobre mim
 
-💡 Sou um profissional de Operações de TI responsável por sustentar sistemas complexos, e recém-formado em Ciência da Computação!<br>
+💡 Sou um profissional de Operações de TI responsável por sustentar sistemas complexos voltados ao back-end na empresa SONDA.<br>
 💻 Tenho experiência no atendimento, processamento, monitoramento, análise e resolução de chamados corporativos de faturamento utilizando tecnologias consolidadas como COBOL, JCL, SQL e Python.<br>
 🎓 Formado em Ciência da Computação pelo UDF Centro Universitário (2026) e atualmente focado em aprofundar meus conhecimentos em <b>Salesforce</b>.<br>
 🌱 Na minha trajetória acadêmica, desenvolvi pesquisas voltadas ao uso de GANs (Redes Adversárias Generativas) para reconhecimento facial, além de projetos práticos em diferentes linguagens de programação e almejando aprofundar mais em um futuro mestrado.<br>
