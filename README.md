@@ -4,12 +4,17 @@
 
 ## 👨🏻‍💻 Sobre mim
 
-!💡 Sou um profissional de Operações de TI responsável por sustentar sistemas complexos, e recém-formado em Ciência da Computação!
-!💻 Tenho experiência no atendimento, processamento, monitoramento, análise e resolução de chamados corporativos de faturamento utilizando tecnologias consolidadas como COBOL, JCL, SQL e Python.
-!🎓 Formado em Ciência da Computação pelo UDF Centro Universitário (2026) e atualmente focado em aprofundar meus conhecimentos em Salesforce.
-!🌱 Na minha trajetória acadêmica, desenvolvi pesquisas voltadas ao uso de GANs (Redes Adversárias Generativas) para reconhecimento facial, além de projetos práticos em diferentes linguagens de programação.
-!🎾 No meu tempo livre, você me encontra nas aulas de tênis, acompanhando a Fórmula 1, jogando online ou escutando músicas.
-!💬 Fique à vontade para me chamar para conversar sobre operações de TI, Salesforce, projetos em Python, Inteligência Artificial ou sobre as corridas do fim de semana!
+💡 Sou um profissional de Operações de TI responsável por sustentar sistemas complexos, e recém-formado em Ciência da Computação!
+
+💻 Tenho experiência no atendimento, processamento, monitoramento, análise e resolução de chamados corporativos de faturamento utilizando tecnologias consolidadas como COBOL, JCL, SQL e Python.
+
+🎓 Formado em Ciência da Computação pelo UDF Centro Universitário (2026) e atualmente focado em aprofundar meus conhecimentos em **Salesforce**.
+
+🌱 Na minha trajetória acadêmica, desenvolvi pesquisas voltadas ao uso de GANs (Redes Adversárias Generativas) para reconhecimento facial, além de projetos práticos em diferentes linguagens de programação.
+
+🎾 No meu tempo livre, você me encontra nas aulas de tênis, acompanhando a Fórmula 1, jogando online ou escutando músicas.
+
+💬 Fique à vontade para me chamar para conversar sobre operações de TI, Salesforce, projetos em Python, Inteligência Artificial ou sobre as corridas do fim de semana!
 
 ## 🛠 Tech Stack
 
